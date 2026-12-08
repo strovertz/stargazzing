@@ -2,7 +2,7 @@
   "repo": "strovertz/stargazzing",
   "seed": "strovertz/stargazzing",
   "timezoneOffsetHours": -3,
-  "generatedAt": "2026-12-07T13:59:36.057Z",
+  "generatedAt": "2026-12-08T13:55:53.916Z",
   "stargazers": [
     {
       "login": "JoaoManierii",
@@ -243,6 +243,10 @@
     {
       "login": "LuanLindolfo",
       "starredAt": "2026-12-07T13:59:36.044Z"
+    },
+    {
+      "login": "aquilaacademico",
+      "starredAt": "2026-12-08T13:55:53.904Z"
     }
   ]
 }
